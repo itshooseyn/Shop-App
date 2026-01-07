@@ -8,11 +8,11 @@ export default function Card({ price, title, category, description, image }) {
 
     const [showDesc, setShowDesc] = useState(false)
     return (
-        <div className="shadow-2xl w-75 p-4 rounded-3xl ms-8 mt-8 hover:scale-[1.05] transition-transform flex flex-col h-100 relative overflow-hidden bg-gray-100/20">
+        <div className="shadow-2xl w-75 p-4 rounded-3xl ms-8 mt-30 hover:scale-[1.05] transition-transform flex flex-col h-100 relative overflow-hidden bg-gray-100/20">
             <div className=' h-55 flex justify-center align-middle'>
                 <img src={image} alt="" className=" mx-auto h-50 " />
             </div>
-            <h1 className="mt-5 font-bold text-xl line-clamp-1">{title}</h1>
+            <h1 className="mt-5 font-bold text-xl line-clamp-1 text-white">{title}</h1>
 
             <div className="mt-auto">
                 <div className="flex justify-between my-4">
@@ -23,7 +23,7 @@ export default function Card({ price, title, category, description, image }) {
                     </span>
                 </div>
 
-                <button className="bg-blue-300/70  px-3 py-1 rounded-4xl w-full flex justify-between items-center " onClick={() => setShowDesc(!showDesc)}>
+                <button className="bg-blue-300/70  px-3 py-1 rounded-4xl w-full flex justify-between items-center text-white " onClick={() => setShowDesc(!showDesc)}>
                     Show more
                     <ExpandMoreIcon />
                 </button>
